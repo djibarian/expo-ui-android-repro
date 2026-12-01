@@ -1,13 +1,14 @@
 # expo-ui Android repro
 
-Minimal reproduction for two independent Android `@expo/ui` issues.
+Minimal reproduction for two independent Android `@expo/ui` issues:
 
-1. **`TextInput.focus()` does not reopen the keyboard.** When the field still
-   holds focus (for example after the keyboard is dismissed with the system
-   back gesture), `inputRef.current.focus()` is a no-op.
-2. **A custom font family ignores `fontWeight` and `fontStyle`.** With a family
-   registered through the `expo-font` config plugin, `Text` always draws the
-   regular face; the family's bold and italic faces are never selected.
+1. **[expo/expo#54647](https://github.com/expo/expo/issues/54647)** —
+   `TextInput.focus()` does not reopen the keyboard when the field still has
+   focus (for example after the keyboard was dismissed with the system back
+   gesture).
+2. **[expo/expo#54648](https://github.com/expo/expo/issues/54648)** — a custom
+   font family registered through the `expo-font` config plugin ignores
+   `fontWeight` and `fontStyle`; every sample uses the regular face.
 
 ## Run
 
