@@ -1,0 +1,31 @@
+{
+	"name": "expo-ui-android-repro",
+	"version": "1.0.0",
+	"private": true,
+	"main": "expo-router/entry",
+	"scripts": {
+		"start": "expo start",
+		"android": "expo run:android"
+	},
+	"dependencies": {
+		"@expo-google-fonts/rubik": "^0.4.2",
+		"@expo/material-symbols": "^0.1.1",
+		"@expo/ui": "~58.0.26",
+		"expo": "~58.0.22",
+		"expo-constants": "~58.0.13",
+		"expo-font": "~58.0.9",
+		"expo-linking": "~58.0.14",
+		"expo-router": "~58.0.25",
+		"expo-status-bar": "~58.0.4",
+		"react": "19.3.0",
+		"react-dom": "19.3.0",
+		"react-native": "0.88.1",
+		"react-native-safe-area-context": "~5.10.1",
+		"react-native-screens": "~4.30.0"
+	},
+	"devDependencies": {
+		"@types/react": "~19.3.0",
+		"babel-preset-expo": "~58.0.27",
+		"typescript": "~6.0.3"
+	}
+}
